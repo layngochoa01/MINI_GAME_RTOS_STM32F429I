@@ -1,0 +1,11 @@
+# STM32CubeIDE junk
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.map
+.mxproject
+
